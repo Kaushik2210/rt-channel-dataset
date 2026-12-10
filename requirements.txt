@@ -1,0 +1,6 @@
+numpy
+torch
+matplotlib
+pytest>=8
+# Only needed to generate new data, not to load it.
+sionna-rt>=2.2,<3
