@@ -60,10 +60,23 @@ is in `labels["path_gain_db"]`.
 On disk it is compressed `.npz` shards plus a `manifest.json` holding every
 generation setting and a SHA-256 per shard.
 
+## Download it
+
+The data (145 MB) is on Hugging Face:
+[svkaushik/rt-channels-munich](https://huggingface.co/datasets/svkaushik/rt-channels-munich).
+After `pip install huggingface_hub`:
+
+```python
+from huggingface_hub import snapshot_download
+from chandata.torch_data import ChannelDataset
+
+root = snapshot_download("svkaushik/rt-channels-munich", repo_type="dataset")
+train = ChannelDataset(root, split="train")
+```
+
 ## Generate it
 
-The data is not in this repo (145 MB). Making it took about 19 minutes on a
-laptop CPU.
+Or make it yourself, which took about 19 minutes on a laptop CPU.
 
 ```
 pip install -r requirements.txt
