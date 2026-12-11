@@ -105,5 +105,10 @@ not need Sionna.
 - Simulated only. It has not been compared with measurements.
 - Receivers have a single antenna.
 
-The Munich scene ships with Sionna RT and is built from map data. Check its
-licence terms before redistributing generated data.
+## Licence of the data
+
+The Munich scene ships with Sionna RT and is built from OpenStreetMap data
+(© OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright)).
+If you share generated data, credit OpenStreetMap and use the same licence. See
+the [data card](docs/DATA_CARD.md). A longer write-up is in
+[docs/blog.md](docs/blog.md).
